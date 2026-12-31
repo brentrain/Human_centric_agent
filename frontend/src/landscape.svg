@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 245" preserveAspectRatio="xMaxYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#e2efe9"/><stop offset="1" stop-color="#fff4d5"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#eef5ed"/><stop offset=".55" stop-color="#eef5ed" stop-opacity="0"/></linearGradient>
+    <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch"/></filter>
+    <g id="tree">
+      <path d="M0-88Q-24-44-15-41Q-29-14-15-17Q-23-4-17-3L18-3Q23-5 13-19Q28-16 14-43Q21-43 0-88" fill="currentColor"/>
+      <path d="M0 6V-57M0-27L-9-35M0-39L7-47M0-13L10-22" stroke="#214943" fill="none" stroke-width="1.6"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H500V245H0z"/>
+  <circle cx="312" cy="92" r="50" fill="#ffcf7a"/>
+  <path fill="#fffdf2" d="M340 74q10-9 25-6q21-31 50-7q15-1 21 13zM150 65q8-12 23-9q25-22 39 4q20-2 25 5z"/>
+  <path d="M215 83q6-2 11 4q4-7 11-7m14-16q4-1 8 3q3-6 9-6m-20 34q4-1 8 3q2-5 7-5" stroke="#3e6863" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path fill="#b8d4bc" d="M0 160Q92 118 145 146T257 131Q318 96 364 120T500 80V245H0"/>
+  <path fill="#87b6a2" d="M0 125Q68 102 142 138T299 157Q385 103 500 107V245H0"/>
+  <path fill="#558d7c" d="M0 152Q108 165 199 176T359 152Q430 111 500 126V245H0"/>
+  <path fill="#c8d793" d="M0 138Q131 129 228 159T380 190L500 184V245H0"/>
+  <path fill="#8db479" d="M0 163Q155 139 294 197T500 197V245H0"/>
+  <path fill="#fff1c9" d="M269 166C334 181 234 191 296 209Q367 229 217 245H334Q434 217 331 198C273 188 350 178 269 166"/>
+  <path fill="#3f7c66" d="M0 208Q90 177 206 209T500 163V245H0"/>
+  <g color="#296759">
+    <use href="#tree" transform="translate(433 181) scale(.94)"/>
+    <use href="#tree" transform="translate(395 193) scale(.58)"/>
+    <use href="#tree" transform="translate(477 174) scale(1.34)"/>
+  </g>
+  <path fill="#19594f" d="M265 245Q397 161 500 168V245"/>
+  <g fill="#f5bf63"><circle cx="399" cy="211" r="4"/><circle cx="435" cy="190" r="3"/><circle cx="470" cy="206" r="4"/><circle cx="374" cy="220" r="3"/></g>
+  <path fill="url(#fade)" d="M0 0H500V245H0z"/>
+  <path filter="url(#paper)" opacity=".085" d="M0 0H500V245H0z"/>
+</svg>
